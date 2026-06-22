@@ -2,7 +2,7 @@
 
 **About me:**
 
-System Design, performancE and clean code, focused on building scalable APIs and exploring the .NET distributed ecosystem.
+System Design, performance and clean code, focused on building scalable APIs and exploring the .NET distributed ecosystem.
 
 <div style="display: inline_block"><br><div align="left">
   <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#">
