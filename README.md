@@ -2,7 +2,7 @@
 
 ## I build software for everyday business operations
 
-Hi, I'm Kleyon, a full-stack developer working with **C# and .NET**. I enjoy turning business rules into workflows people can use on the web and on mobile. I care about how those workflows feel to use and how easy the code is to maintain as the product grows.
+Hi, I'm Kleyon, a full-stack Software Engineer working with **C# |.NET | Flutter | React | JavaScript**. I enjoy turning business rules into workflows people can use on the web and on mobile. I care about how those workflows feel to use and how easy the code is to maintain as the product grows.
 
 ## Featured projects
 
