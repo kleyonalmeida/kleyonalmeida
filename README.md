@@ -1,18 +1,13 @@
-## Hello! I'm Kleyon Almeida
+![Kleyon Almeida](./profile-banner.png)
 
-**About me:**
+**Full-stack development · C# & .NET**
 
-Design System, performance and clean code, focused on building scalable APIs and exploring the .NET distributed ecosystem.
+I build APIs with C# and .NET. I'm interested in how design systems help make web interfaces consistent and easier to use.
 
-<div style="display: inline_block"><br><div align="left">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt=".NET">
-  <img align="center" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server">
-</div>
+## Selected work
 
-##
+<!-- When you have a public full-stack project to share, add it here above Anubis. Describe what users can do and list the frontend and backend technologies you used. -->
 
-<div> 
-  <a href="https://instagram.com/kleyon_almeida" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/kleyon-almeida-08973318b/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+- **[Anubis](https://github.com/kleyonalmeida/Anubis)** · A C# command-line tool for security analysis, built with Clean Architecture and .NET Native AOT.
+
+<!-- Paste your LinkedIn link here if you'd like to keep it on your GitHub profile. -->
