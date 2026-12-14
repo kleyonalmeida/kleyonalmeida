@@ -12,13 +12,13 @@ Small manufacturers need to know what they have in stock, what they're producing
 
 **C# · .NET · Flutter · Clean Architecture**
 
-[CorpCore](www.corpcore.com.br)
+[CorpCore](https://www.corpcore.com.br)
 
 ### Personal Portfolio
 
 I wanted my portfolio to feel like a site worth exploring. Its opening interaction reveals a robotic face over my photo, then the page guides visitors through my projects, the technologies I use, and my professional experience.
 
-[Portfólio](kleyonalmeida.vercel.app/)
+[Portfólio](https://www.kleyonalmeida.vercel.app/)
 
 <!-- Link this heading to the published portfolio site. -->
 
